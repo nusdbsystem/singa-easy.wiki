@@ -1,7 +1,7 @@
 # PANDA Front-end / Back-end APIs
 
 - [link to the Swagger API Documentation](https://app.swaggerhub.com/apis/wild-flame/Rafiki/0.0.1)
-- cURL usage examples: https://github.com/easyfan327/rafiki_panda_dev/blob/panda-dev/web/cURLutil.sh 
+- cURL usage examples: https://github.com/nusdbsystem/singa-auto/blob/master/web/cURLutil.sh
 ## A. Dataset Upload Page
 
 ### Existing APIs (with modification)
